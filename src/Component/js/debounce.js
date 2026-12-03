@@ -19,21 +19,21 @@ const search = (query) =>{
 
 const newDeb = debounce(search, 300)
 
-// search("h")
-// search("ha")
-// search("har")
-// search("hard")
-// search("hard ")
-// search("hard j")
-// search("hard js")
+search("h")
+search("ha")
+search("har")
+search("hard")
+search("hard ")
+search("hard j")
+search("hard js")
 
-// newDeb("h")
-// newDeb("ha")
-// newDeb("har")
-// newDeb("hard")
-// newDeb("hard ")
-// newDeb("hard j")
-// newDeb("hard js dfghjkl;")
+newDeb("h")
+newDeb("ha")
+newDeb("har")
+newDeb("hard")
+newDeb("hard ")
+newDeb("hard j")
+newDeb("hard js dfghjkl;")
 
 
 
