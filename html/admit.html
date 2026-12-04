@@ -1,0 +1,114 @@
+<html>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yourcdnpath/brittany-signature.css">
+    <link href="https://fonts.cdnfonts.com/css/brittany-signature" rel="stylesheet">
+
+
+</head>
+
+<body>
+    <div class="certificate-container"
+        style="max-width: 485px; margin:auto; background: #FFFFFF;  overflow: hidden; font-family: Arial, sans-serif; line-height: 1.4;">
+        <div class="certificate-header"
+            style="width:100%; height:66px;display: flex; align-items: center; background: #531F75;">
+            <div class="header-content" style="display: flex; align-items: center;gap:50px">
+                <div class="header-left" style="margin:auto; display: flex; align-items: center; gap: 15px;">
+                    <div class="iit-logo"
+                        style=" display: flex; align-items: center;  color: white; padding-left:20px;">
+                        <img src="https://cdn.masaischool.com/general/SPJIMR_Logo.png-1796382613495-1796382613677.png" alt=""
+                            height="44px" style="height:44px;" />
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="certificate-body" style="background: #FFFFFF; padding: 17px 29px 0px 29px;">
+            <div class="student-details" style="display: flex; gap: 12px;">
+                <div
+                    style="width: 103px; height: 126px; background: #e5e7eb; border-radius: 8px; overflow: hidden; flex-shrink: 0;">
+                    <% if (profilePicture) { %> <img src="<%= profilePicture %>" alt="Student Photo"
+                            style="width: 100%; height: 100%; object-fit: cover;" crossorigin="anonymous">
+                        <% } else { %>
+                            <div
+                                style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: #6b7280; font-size: 12px;">
+                                Photo</div>
+                            <% } %>
+                </div>
+
+
+
+                <div class="details-column" style="width:100%">
+                    <h3 style="margin:0;font-size:18px; color:#000; font-weight: 600; font-family: Poppins;">
+                        <%= fullLegalName %>
+                    </h3>
+                    <table style="width: 100%; border-collapse: collapse; font-family: Poppins;">
+                        <tbody>
+
+                            <tr>
+                                <td style="width: 80px; padding: 2px 0; font-size:12px; font-weight:500; color:#000;">ID
+                                    No</td>
+                                <td style="width: 10px; padding: 2px 4px; font-size:12px; font-weight:500; color:#000;">
+                                    :</td>
+                                <td style="padding: 2px 0; font-size:12px; font-weight:500; color:#000;">
+                                    <%= studentId %>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td
+                                    style="width: 80px; padding: 2px 0; font-size:12px; font-weight:500; color:#000; vertical-align: top;">
+                                    Course</td>
+                                <td
+                                    style="width: 10px; font-size:12px;padding: 2px 4px; font-weight:500; color:#000; vertical-align: top;">
+                                    :</td>
+                                <td style="padding: 2px 0; font-size:12px; font-weight:500; color:#000;">
+                                    <%= trackName %>
+                                </td>
+                            </tr>
+                            <% if (idCardValidation) { %>
+                                <tr>
+                                    <td
+                                        style="width: 80px; padding: 2px 0; font-size:12px; font-weight:500; color:#000;">
+                                        Valid Upto</td>
+                                    <td
+                                        style="width: 10px; padding: 2px 4px; font-size:12px; font-weight:500; color:#000;">
+                                        :</td>
+                                    <td style="padding: 2px 0; font-size:12px; font-weight:500; color:#000;">
+                                        <%= idCardValidation %>
+                                    </td>
+                                </tr>
+                                <% } %>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+        <div
+            style="margin-top: 20px; display: flex; justify-content: end; align-items: end; padding-right: 60px ;position:relative;">
+         <img src="https://cdn.masaischool.com/general/Debmallya_Chatterjee_sign_1.png-1796382237313-1796382237477.png" alt="">
+        </div>
+
+        <div
+            style=" display: flex; justify-content: end; align-items: end; background:#531F75; width: 100%;padding-bottom: 5px;">
+
+            <p
+                style="margin: 2px; font-size: 10px; color:#FFFFFF;margin-top:10px; padding-right: 20px; text-align: center;">
+                Debmallya Chatterjee<br>  
+                Co-Programme Director
+                
+            </p>
+
+        </div>
+
+    </div>
+</body>
+
+</html>
